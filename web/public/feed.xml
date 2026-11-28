@@ -5,7 +5,295 @@
     <link>https://karelgo.github.io/QuantumObservatory</link>
     <description>Everything that happened in quantum computing, collapsed into one daily digest. A QuantumVerse sister project.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 15:58:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 14:55:50 GMT</lastBuildDate>
+    <item>
+      <title>Quantum Computing 101: Can a Cat be Alive and Dead at The Same Time?</title>
+      <link>https://thequantuminsider.com/2026/11/27/quantum-computing-101-can-a-cat-be-alive-and-dead-at-the-same-time/</link>
+      <guid isPermaLink="false">2026-11-28-quantum-computing-101-can-a-cat-be-alive-and-dead-at-the-sam</guid>
+      <pubDate>Fri, 27 Nov 2026 16:51:24 GMT</pubDate>
+      <category>industry</category>
+      <description>via The Quantum Insider</description>
+    </item>
+    <item>
+      <title>Gyeonggi Province Holds Forum on Quantum and Semiconductor Industry Cooperation</title>
+      <link>https://thequantuminsider.com/2026/11/27/gyeonggi-province-quantum-industry-development-forum/</link>
+      <guid isPermaLink="false">2026-11-28-gyeonggi-province-holds-forum-on-quantum-and-semiconductor-i</guid>
+      <pubDate>Fri, 27 Nov 2026 16:07:06 GMT</pubDate>
+      <category>industry</category>
+      <description>via The Quantum Insider</description>
+    </item>
+    <item>
+      <title>BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks</title>
+      <link>https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/</link>
+      <guid isPermaLink="false">2026-11-28-bluequbit-releases-ai-engineered-state-vector-simulator-outp</guid>
+      <pubDate>Sat, 28 Nov 2026 04:44:48 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>Researchers Propose Fault-Tolerant Quantum Processor Architecture Controlled by 20 or Fewer External Wires</title>
+      <link>https://quantumcomputingreport.com/researchers-propose-fault-tolerant-quantum-processor-architecture-controlled-by-20-or-fewer-external-wires/</link>
+      <guid isPermaLink="false">2026-11-28-researchers-propose-fault-tolerant-quantum-processor-archite</guid>
+      <pubDate>Sat, 28 Nov 2026 04:17:13 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>Algorithmiq and IBM Quantum Execute 40-Qubit Discrete-Time Quantum Walks on Biological Networks</title>
+      <link>https://quantumcomputingreport.com/algorithmiq-and-ibm-quantum-execute-40-qubit-discrete-time-quantum-walks-on-biological-networks/</link>
+      <guid isPermaLink="false">2026-11-28-algorithmiq-and-ibm-quantum-execute-40-qubit-discrete-time-q</guid>
+      <pubDate>Sat, 28 Nov 2026 04:02:59 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>QuTech Demonstrates Weight-Four Stabilizer Parity Checks in a Silicon Spin-Shuttling Processor</title>
+      <link>https://quantumcomputingreport.com/qutech-demonstrates-weight-four-stabilizer-parity-checks-in-a-silicon-spin-shuttling-processor/</link>
+      <guid isPermaLink="false">2026-11-28-qutech-demonstrates-weight-four-stabilizer-parity-checks-in-</guid>
+      <pubDate>Sat, 28 Nov 2026 03:47:47 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>QuTech Launches Quantum Systems Integration Unit to Build Open-Architecture Superconducting Systems</title>
+      <link>https://quantumcomputingreport.com/qutech-launches-quantum-systems-integration-unit-to-build-open-architecture-superconducting-systems/</link>
+      <guid isPermaLink="false">2026-11-28-qutech-launches-quantum-systems-integration-unit-to-build-op</guid>
+      <pubDate>Sat, 28 Nov 2026 03:13:18 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>QuTech Coordinates €47.5 Million ($52 Million USD) European Quantum Internet Alliance Phase to Build Full-Stack Prototype</title>
+      <link>https://quantumcomputingreport.com/qutech-coordinates-e47-5-million-52-million-usd-european-quantum-internet-alliance-phase-to-build-full-stack-prototype/</link>
+      <guid isPermaLink="false">2026-11-28-qutech-coordinates-47-5-million-52-million-usd-european-quan</guid>
+      <pubDate>Sat, 28 Nov 2026 02:40:53 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>Dutch HAIQ Consortium Awarded €7.4 Million ($8.1 Million USD) NWO Grant to Combine Human Intuition and AI for Quantum Control and Circuit Optimization</title>
+      <link>https://quantumcomputingreport.com/dutch-haiq-consortium-awarded-e7-4-million-8-1-million-usd-nwo-grant-to-combine-human-intuition-and-ai-for-quantum-control-and-circuit-optimization/</link>
+      <guid isPermaLink="false">2026-11-28-dutch-haiq-consortium-awarded-7-4-million-8-1-million-usd-nw</guid>
+      <pubDate>Sat, 28 Nov 2026 02:33:50 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>TU Delft Demonstrates First Hybrid HPC-Quantum Workflow Linking DelftBlue Supercomputer and Tuna-17 Processor</title>
+      <link>https://quantumcomputingreport.com/tu-delft-demonstrates-first-hybrid-hpc-quantum-workflow-linking-delftblue-supercomputer-and-tuna-17-processor/</link>
+      <guid isPermaLink="false">2026-11-28-tu-delft-demonstrates-first-hybrid-hpc-quantum-workflow-link</guid>
+      <pubDate>Sat, 28 Nov 2026 02:19:12 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>QuTech and TU Delft Researchers Awarded ERC Synergy Grant to Co-Integrate Spin Qubits and Cryo-CMOS Electronics</title>
+      <link>https://quantumcomputingreport.com/qutech-and-tu-delft-researchers-awarded-erc-synergy-grant-to-co-integrate-spin-qubits-and-cryo-cmos-electronics/</link>
+      <guid isPermaLink="false">2026-11-28-qutech-and-tu-delft-researchers-awarded-erc-synergy-grant-to</guid>
+      <pubDate>Sat, 28 Nov 2026 02:12:48 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>QuTech Demonstrates Coherent Control of a Majorana-Based Qubit in Coupled Kitaev Chains</title>
+      <link>https://quantumcomputingreport.com/qutech-demonstrates-coherent-control-of-a-majorana-based-qubit-in-coupled-kitaev-chains/</link>
+      <guid isPermaLink="false">2026-11-28-qutech-demonstrates-coherent-control-of-a-majorana-based-qub</guid>
+      <pubDate>Sat, 28 Nov 2026 01:22:22 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>Efficient Hamiltonian dynamics tomography</title>
+      <link>https://www.nature.com/articles/s41534-026-01422-9</link>
+      <guid isPermaLink="false">2026-11-28-efficient-hamiltonian-dynamics-tomography</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <category>research</category>
+      <description>via npj Quantum Information</description>
+    </item>
+    <item>
+      <title>Naples Federico II Models Hybridized Light &amp; Magnetism</title>
+      <link>https://quantumzeitgeist.com/magnon-photon-interactions-resonant-cavity-modeling-hybridization/</link>
+      <guid isPermaLink="false">2026-11-28-naples-federico-ii-models-hybridized-light-magnetism</guid>
+      <pubDate>Fri, 27 Nov 2026 16:43:11 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Researchers Boost Qubit Stability to 2.231% with New Fusion Method</title>
+      <link>https://quantumzeitgeist.com/qubit-stability-fusion-method-discrete-continuous-variables/</link>
+      <guid isPermaLink="false">2026-11-28-researchers-boost-qubit-stability-to-2-231-with-new-fusion-m</guid>
+      <pubDate>Fri, 27 Nov 2026 16:30:44 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Ethereum to Counter Quantum and AI Threats with Hash Signatures</title>
+      <link>https://quantumzeitgeist.com/ethereum-counter-quantum-threats-hash-signatures/</link>
+      <guid isPermaLink="false">2026-11-28-ethereum-to-counter-quantum-and-ai-threats-with-hash-signatu</guid>
+      <pubDate>Fri, 27 Nov 2026 16:30:23 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Quantinuum chip prepares low-temperature quantum states with fewer layers</title>
+      <link>https://quantumzeitgeist.com/quantinuum-chip-prepares-low-temperature-states/</link>
+      <guid isPermaLink="false">2026-11-28-quantinuum-chip-prepares-low-temperature-quantum-states-with</guid>
+      <pubDate>Fri, 27 Nov 2026 16:26:53 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>London Quantum Cluster receives funds to expand work</title>
+      <link>https://quantumzeitgeist.com/london-quantum-cluster-receives-funds/</link>
+      <guid isPermaLink="false">2026-11-28-london-quantum-cluster-receives-funds-to-expand-work</guid>
+      <pubDate>Fri, 27 Nov 2026 16:25:19 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Quantum test reduces complexity for composite hypothesis problems</title>
+      <link>https://quantumzeitgeist.com/epsrc-quantum-test-reduces-complexity-composite/</link>
+      <guid isPermaLink="false">2026-11-28-quantum-test-reduces-complexity-for-composite-hypothesis-pro</guid>
+      <pubDate>Fri, 27 Nov 2026 16:22:09 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>New theory lets quantum states scale past 10,000 photons</title>
+      <link>https://quantumzeitgeist.com/photons-theory-lets-quantum-states/</link>
+      <guid isPermaLink="false">2026-11-28-new-theory-lets-quantum-states-scale-past-10-000-photons</guid>
+      <pubDate>Fri, 27 Nov 2026 16:22:01 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Qsensato joins Cannes festival to push quantum sensing forward</title>
+      <link>https://quantumzeitgeist.com/quantum-sensing-qsensato-joins-cannes-festival/</link>
+      <guid isPermaLink="false">2026-11-28-qsensato-joins-cannes-festival-to-push-quantum-sensing-forwa</guid>
+      <pubDate>Fri, 27 Nov 2026 16:21:44 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Solid-state quantum storage breaks 90% efficiency, a key milestone for networks</title>
+      <link>https://quantumzeitgeist.com/american-physical-solid-state-90-percent/</link>
+      <guid isPermaLink="false">2026-11-28-solid-state-quantum-storage-breaks-90-efficiency-a-key-miles</guid>
+      <pubDate>Fri, 27 Nov 2026 16:10:25 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Institute for Quantum Computing builds quantum sources for Canada’s first satellite mission</title>
+      <link>https://quantumzeitgeist.com/iqc-quantum-satellite-mission-institute-computing/</link>
+      <guid isPermaLink="false">2026-11-28-institute-for-quantum-computing-builds-quantum-sources-for-c</guid>
+      <pubDate>Fri, 27 Nov 2026 16:09:32 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>The 3 Best Quantum Computing Stocks to Buy in the Tech Sell-Off - The Motley Fool</title>
+      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVlBhbHpwU2hmQVVVeFRodWt2b0VrQlAyczZ4dW5jMy1WWHRYbVY3cjNGY0Q0djlaRkIwX25Da2N4VEJVRGZZX2NSLTVZcEZkRWVZeTBhekFCMmg5SDdHZ2JuRUdNMk1PLS1iQXV0UUo3V20ybEo3V00wLUxCX3FNRWpIRjJVZU9MT0dwaWV4ZWNzODFwenNsQnhkVlBCSjdmRHJQbXdiblI1QQ?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-the-3-best-quantum-computing-stocks-to-buy-in-the-tech-sell-</guid>
+      <pubDate>Sat, 28 Nov 2026 14:37:02 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>D-Wave Quantum (NYSE: QBTS) Commands 10X Valuation Premium Despite 69% Annual Stock Slide As Dual-Platform Bet Takes Shape - Foreign Policy Journal</title>
+      <link>https://news.google.com/rss/articles/CBMi-wFBVV95cUxPX0ROeDZMaTJ6X0I1cTk3ajN4T3dlWTc1LXI4dElIdWdvM283VEZXSkptMmtpeUpkeXdDR2k1MlpBNDQyWExNdENiR01Jb2VBekhDTWNMNHNaREZYaUdMU25kaWl0eHI3Ymx0R3pDb0pDY3haeGJwdTJBWVVtYzFLamVMaVU0MVdaakdwckNVN0ZWd0FKTnd5eTk4MUlGQ1VxRV9oREh6eS1mdDAyendvVWszVlA2bGVlVXhNeVZVRWN1ZUhYdk1MT0llUVJkLVBXVmZyM19pOVN4bUdlTjZuTXpmbmlGNzZZMXdTbU5SbTIta3FPX1VyNV9Faw?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-d-wave-quantum-nyse-qbts-commands-10x-valuation-premium-desp</guid>
+      <pubDate>Sat, 28 Nov 2026 12:22:51 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>Don't worry about AI... Quantum computing might well get you first, Bank Of England boss warns - https://www.facilitiesmanagement-now.com/</title>
+      <link>https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdld0UzlhWTNJbDN6Y3lkOFdzQkZLS1FmTEVQQTNaYS1KME9NaXJsQjJUTV9BdVpTLWIxSU9GdHpkdFpyYmticjNENUpWU2gyTUx5V0RBLWo0NFJKT3BWbUpwVTVmM2tHVXU1dUcwZjZDeWY2eE14eFMwc2hoUDM3aVJSbDJCWW5qM19ZYkRRNVZDY092cmJjUEpteGh4aVR1VWVybkNHZWN6YWx0bzc1c2J6eS0xeF8ycjlaZFM2UW85eklkV0xkbk0xRlQ5Qkdyay1RTXFFTHFQczBCdFJrYW9n?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-don-t-worry-about-ai-quantum-computing-might-well-get-you-fi</guid>
+      <pubDate>Sat, 28 Nov 2026 11:19:49 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>Quantum: 'Five years, that's all we got…' - The Register</title>
+      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHl4X00zNEoyZDlia3NYYUgwek9PNVQ5bThqN3dieVlkNFFzaGtROUtIWC1PQ1hfWjRHM0NEYmZTTF9IeVljOXIzU1FlZkdNWlNJRnkweFFLYWlrT2VReXRQZXNtUXNhUzlpeW84bnNKTE1Wdm40QXlrU29VVG9id3RKYmFNWHdqdEZkU1p6SQ?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-quantum-five-years-that-s-all-we-got-the-register</guid>
+      <pubDate>Sat, 28 Nov 2026 09:24:00 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>Quantum Computing Companies Database (2,300+ Companies) | TQI - The Quantum Insider</title>
+      <link>https://news.google.com/rss/articles/CBMib0FVX3lxTE1xMWt5b3FLbzRKTzVscnRkamt4MElkdFduNTR5ZmFqbTk4VlhHNWdoLTBiOTZuZEFYaGhmS2o2bXFiRFE4aTZxajJGUVhXMEpqMnJyXy1YWE4xVDJ4NFBTenVtVGlob2ZqZTBOc2lWVQ?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-quantum-computing-companies-database-2-300-companies-tqi-the</guid>
+      <pubDate>Sat, 28 Nov 2026 07:53:45 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>Vector Singularity raises second round within six months as Alibaba makes first quantum computing investment - BigGo Finance</title>
+      <link>https://news.google.com/rss/articles/CBMidkFVX3lxTE5VVndPdzdLU0oxNU1POUdOVkFmZDBYaUt0SDBSSWJXU3kzSTFGbm5YRXd0blM5YlBkclg0V2dCOGNGbmk0NkNGV3NfLW5rTEdmVkZCUklGQUM5MmFrTW81RllYcXA5X21nNE9GMkFrcVhyLUpEM3c?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-vector-singularity-raises-second-round-within-six-months-as-</guid>
+      <pubDate>Sat, 28 Nov 2026 06:25:00 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>Roozbeh Sadeghian | Quantum computing is coming to Pennsylvania - cnhinews.com</title>
+      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHdydmtXaGI3WkV3V0p1dS1VZ0hRTE92Q2pkR2xlX1g1VTVlT2VRaGpna0JhQmFmd1Y4SFp4T2RRM2ItUW93MHpCTDdoMy1IcUt2YlhjSjhhOUVzaHBDZEU0ME5oSHByTXZ5cXlaRDBLOURLT1I2V1NOMVJlT05mLWQ0aXBfVFV1dVRjZUlRcExZYWp5V3A2M01sQkxmMkljMk5uSHV3?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-roozbeh-sadeghian-quantum-computing-is-coming-to-pennsylvani</guid>
+      <pubDate>Sat, 28 Nov 2026 05:15:00 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>Roozbeh Sadeghian | Quantum computing is coming to Pennsylvania - The Tribune-Democrat</title>
+      <link>https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLTVZbnFRMFpXajN6bjZLbjA1R0U1R25xb29RT2ZMSjRJQnJMcHZ6VExyOUJOQjQ0SHFsbEg1M2pYMm5wZFJvYkRFejdvQ251c0NyOWtybm5teWtJVGZ3TEV4MS1UeU1Mbi10ejZYSU5sc0pxZE94My1sVTFON1dScEZmeEphdGJkbjVObEZtX2ZoMTBDWEFId2N3TER5V3BLUzJnNWptZ3RnWkJUclNlS0hTRzh5c3c1OHJXOGhhX3lVVWlHMGdEMmQwekVYbkpxSTJQQUlUdmVJb29uM0I2aU9tcHN5RGcycm0yNU9IcXM?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-roozbeh-sadeghian-quantum-computing-is-coming-to-pennsylvani-2</guid>
+      <pubDate>Sat, 28 Nov 2026 05:15:00 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>IonQ (NYSE: IONQ) Moves To Nearly Double Cybersecurity Customer Base As Quantum Security Market Heats Up - Foreign Policy Journal</title>
+      <link>https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeTZNaXpZbktwc1V6bDZfUDAyZnRjRTE4bXhGR2RjX3pRMmJOdXVJQzRSdm80RDJJLUZmMG1VOVhTYkRJa0NJNU1QWWd5cU5vZmtrQkRWNGNaNzA4c29wcEVqTHJlQTdrRTZmMll6VXItQ3luZkoxU29ERmNYeC1JNDRHSWNLNHdpUzB5d3oxLWVNWmo0eFVyMkRnU0EtQ2VtRGlua2Y1YmpnMkY2TG9zMzJoU3dCajQzVENBSkx0WENxZGg0Y0xINzduUlJlam4xRHU2bEQ2cFd5cEtsdzBEb1dpQUw?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-ionq-nyse-ionq-moves-to-nearly-double-cybersecurity-customer</guid>
+      <pubDate>Sat, 28 Nov 2026 02:25:00 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>Physicists break through a major speed barrier in quantum computing - Earth.com</title>
+      <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHNVdmo3azItbEhzYUFEM2ZFRENERlNvVU4wUmFwamRuU19zeGlyLTlwNzRxYjI5clJkeFhzYTZYLW5qSVU3d0RUeV9WNWx6WDJuYzhtSTZDQWxjMnQtTGJqRlpWN3gwYnNkVnpSYnhmMHItelNqWjlHVFVmZU1IeVdoRE56dWlSTWRGX1IzYlNFZHFqcUd0RzYtX05LblU?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-physicists-break-through-a-major-speed-barrier-in-quantum-co</guid>
+      <pubDate>Fri, 27 Nov 2026 23:15:00 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>Khosla warns AI and quantum computing could threaten crypto security by 2030 - Crypto Briefing</title>
+      <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUdrZG4zWEFydkpySk03aTJKX0V3X2tuVU9TQnJDTVZTb2R6aTExczVVVDNfcVZPbUJHQkc0ekJWc1RkcjRwRTMxR3pXTWNISEkzV0UtRWZCaWNFeTFVUVNiVzNQcU1JQ2NBcld5aGlzcmQ1VW9lOU9mUzNXdEMwUHR4TUR6eGRkclhwSV9Qa0VEUVZBWjcxT3FJSmk5MkJQUmdaUDBLYw?oc=5</link>
+      <guid isPermaLink="false">2026-11-28-khosla-warns-ai-and-quantum-computing-could-threaten-crypto-</guid>
+      <pubDate>Fri, 27 Nov 2026 22:09:52 GMT</pubDate>
+      <category>industry</category>
+      <description>via Google News — quantum computing</description>
+    </item>
+    <item>
+      <title>New research establishes fundamental complexity limit for quantum circuit optimization</title>
+      <link>https://phys.org/news/2026-11-fundamental-complexity-limit-quantum-circuit.html</link>
+      <guid isPermaLink="false">2026-11-28-new-research-establishes-fundamental-complexity-limit-for-qu</guid>
+      <pubDate>Fri, 27 Nov 2026 22:40:04 GMT</pubDate>
+      <category>research</category>
+      <description>via Phys.org — Quantum Physics</description>
+    </item>
+    <item>
+      <title>ATLAS finds hints of the hidden structure of the vacuum</title>
+      <link>https://phys.org/news/2026-11-atlas-hints-hidden-vacuum.html</link>
+      <guid isPermaLink="false">2026-11-28-atlas-finds-hints-of-the-hidden-structure-of-the-vacuum</guid>
+      <pubDate>Fri, 27 Nov 2026 18:40:06 GMT</pubDate>
+      <category>research</category>
+      <description>via Phys.org — Quantum Physics</description>
+    </item>
     <item>
       <title>Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of up to €30 Million</title>
       <link>https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/</link>
@@ -115,294 +403,6 @@
       <link>https://quantumzeitgeist.com/minnesota-twin-rtx-5090-gpu-120x/</link>
       <guid isPermaLink="false">2026-11-27-rtx-5090-gpu-achieves-120x-faster-quantum-decoding-of-bicycl</guid>
       <pubDate>Thu, 26 Nov 2026 16:09:13 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Zeitgeist</description>
-    </item>
-    <item>
-      <title>Doubling resonator shift halves transmon qubit measurement time</title>
-      <link>https://quantumzeitgeist.com/resonator-shift-measurement-time-doubling-transmon/</link>
-      <guid isPermaLink="false">2026-11-27-doubling-resonator-shift-halves-transmon-qubit-measurement-t</guid>
-      <pubDate>Thu, 26 Nov 2026 16:09:08 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Zeitgeist</description>
-    </item>
-    <item>
-      <title>Bound entanglement exists in a state with negative partial transpose</title>
-      <link>https://quantumzeitgeist.com/boston-university-bound-entanglement-exists-state/</link>
-      <guid isPermaLink="false">2026-11-27-bound-entanglement-exists-in-a-state-with-negative-partial-t</guid>
-      <pubDate>Thu, 26 Nov 2026 16:09:05 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Zeitgeist</description>
-    </item>
-    <item>
-      <title>Quantum lithium niobate cavities show voltage-driven light shifts</title>
-      <link>https://quantumzeitgeist.com/massachusetts-technology-lithium-niobate-cavities-quantum/</link>
-      <guid isPermaLink="false">2026-11-27-quantum-lithium-niobate-cavities-show-voltage-driven-light-s</guid>
-      <pubDate>Thu, 26 Nov 2026 16:09:04 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Zeitgeist</description>
-    </item>
-    <item>
-      <title>Copper clusters show entanglement plateaus at low temperatures</title>
-      <link>https://quantumzeitgeist.com/alikhanyan-entanglement-plateaus-copper-clusters-low/</link>
-      <guid isPermaLink="false">2026-11-27-copper-clusters-show-entanglement-plateaus-at-low-temperatur</guid>
-      <pubDate>Thu, 26 Nov 2026 16:08:59 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Zeitgeist</description>
-    </item>
-    <item>
-      <title>Standard Chartered expands quantum computing research programme - WebWire</title>
-      <link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qUmRqQ0ZwUFdtYk5xX0pCYm1QQ0EzREZKaV85VXJuaWdRQlc1Rmk2VllWZ3dzWV9aeDBWaG4wOUxCZ2pqZm1PMkF1VlRWOEFfTFFiMnV5am4xV19ZdmJITA?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-standard-chartered-expands-quantum-computing-research-progra</guid>
-      <pubDate>Fri, 27 Nov 2026 15:38:05 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Researchers Widen Gap Between Quantum &amp; Classical Graph Coloring - Quantum Zeitgeist</title>
-      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNVzM4bjA5eTg1dUFtMXVlS2lzSm9uejZWS3hYWm5WNVBLOEVrRks2VVZGa1l4TTd1R0I5RS05MTh2Z05PM1QtRnNkSGN4R04wZk1pLUFfOFNNaEtxWnBVTzJDRlNiRUtXX2xlUGk3WTYxU2lHN2VQXzNkZXBmWTUyejZ5emtQNDA?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-researchers-widen-gap-between-quantum-classical-graph-colori</guid>
-      <pubDate>Fri, 27 Nov 2026 15:02:19 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Quantum Computing stock rises as momentum indicators flash mixed signals - Traders Union</title>
-      <link>https://news.google.com/rss/articles/CBMikwFBVV95cUxQX3hGUXFKMlJKVk1HaEhXT1RMNlVacXBtMjVhbXlVNDNjRXJIazVqRlREbk1zeUtjOGJqZk41Tndjd2xsYTJIOTNoR0lvQmtXNzdYOW1YTUdFWXVrNTl4aFllcTlibV8zRU4tWTgwcy1laFl4Ni1mZkZTMm0xSm4zMG9Xby0yYmlfQzlLOEtKUWpyQ0E?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-quantum-computing-stock-rises-as-momentum-indicators-flash-m</guid>
-      <pubDate>Fri, 27 Nov 2026 14:46:34 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Pavia Team Finds Most Efficient Kernel For Simulating Dissipation - Quantum Zeitgeist</title>
-      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxQbUVmODBtcS1SUENhS2lIVE5tRXp3MGdlTmtRNmp6bm5iU0U1RGNxV2kteExTN0drazBuakhHem5uTi1PRnNnYzZtdEtLUldOM2JtU3d4bXd0Zm1HalMwUUxxOFpZYTRJbUNQVTFFVWxYbWRfQ293d2lCYkp6Y3Z6ZGo4NnRxc2psVE9xZ180di1xSzd6Sm9jVg?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-pavia-team-finds-most-efficient-kernel-for-simulating-dissip</guid>
-      <pubDate>Fri, 27 Nov 2026 14:41:53 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Florida Atlantic hosts inaugural statewide quantum hackathon championship - Refresh Miami</title>
-      <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTlwM0gxbF9wZzIxRFMzRVNBTWdKT2JaX2hvX2MtWFZxUmhmb1ZmemI2SVowMEIwdC04OHpwY0Vqb2p3eEh1UTJUb3dxaXVvVVRXRDRuak9rUGpmd3dVcklVN0wtNFpCZHdmXzI2aF85cG9TS1RNVHFFWjhIUnI5YmlmUnpKZ1lkb1piZTdfUC1JRzJQVWZtN2pmRExodHU3bktkcU9mbw?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-florida-atlantic-hosts-inaugural-statewide-quantum-hackathon</guid>
-      <pubDate>Fri, 27 Nov 2026 14:00:00 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Researchers Cut CNOT Gates By 50% With New Compiler - Quantum Zeitgeist</title>
-      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNeTU5MHB2RHF1cHhSb0ZDUWR5Y1NIN0thUW0wUFJTWl9uNGlGVE9aUTBZekozLVNwUkZYQUpNY3RIaFhGcS15ZV9TRnIwc1d0WS1EU09jME15aWlfRUd4V1J3WDI1OVFybG1rRDdhNS1iejM1UGpmcDhhejJsb19GLUJrQTRHbzg?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-researchers-cut-cnot-gates-by-50-with-new-compiler-quantum-z</guid>
-      <pubDate>Fri, 27 Nov 2026 13:26:00 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>IQM and QAI team up to bring quantum computing to Korean data centers - eeNews Europe</title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxOa1d2VTdxMFd6LWVIeFI3dFp2QWJLeE9jZlVFOUZsUmVBd0R1Nk1Cc0NYRjhERmJ5TTMzNU4taTZDVXY0OHNJa01QWEpVOW9iaTJ0clNfVTN5ak44UklNNGFabHVsekE4ZlFoc3A3R0xUOTBHREZONnRuZUQwSHJJc2pQd3gzbFU1VHVvY0U1bDJPU214NXYxb29peTNubUpTQk5Ibg?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-iqm-and-qai-team-up-to-bring-quantum-computing-to-korean-dat</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:56 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Israel Emerges as a Global Quantum Technology Leader - Mexico Business News</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzZXQlFoOUJHUXVneXJOZnNOa2tIck84Rm02aEVDM0EwUFhzeEhIYlphazRBT1FoZ1M0QWdGRFlMUzIwYy10czR6VkJnQlRiQktRZlV3M1ZPcHFKVDRaWm03Nk0zN1BfbXJZR01iYldQN0t0UldXQnJXUFpNR2lQUl9RaXRmZDBqbWpxNlh3?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-israel-emerges-as-a-global-quantum-technology-leader-mexico-</guid>
-      <pubDate>Fri, 27 Nov 2026 13:00:00 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>6G Security Challenge: Addressing Unavoidable Risks from Easily Cracked Traditional Passwords - 36Kr</title>
-      <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kLVNPb05TNHNIQ1dRVHh5QkxWRlhFS1VwSm1OdWItSzZlTU9CMzRKRVBOTXp1aDN4OWtTTW41S1c0SjBBUXdsQlpVQlJsak50YmQ0?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-6g-security-challenge-addressing-unavoidable-risks-from-easi</guid>
-      <pubDate>Fri, 27 Nov 2026 12:31:26 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Infleqtion Q3 Earnings Call Points to a Bigger Computing Business - TradingView</title>
-      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxNbHQ1MEhRZkNEYWdXX2tXTEtlV3BOMmZpWGR5NWVWbTlMMFRoOG42NjNLcmVDZklRRWZHcVJNdktWa1RhMV9oM2VUWmZKYmM3SGVYbklkY2doZWJoWWJHQlNmcE94cHJDbEhhQnlpeXppLU1pVE9ONWU0TmVrT3ZwU3NIazFuYS1pQlVCbW9xaUNjclZQWnZBM1E2QjdGeXItVmcwMlUwRVVwLWlGMV9STVgzUGlFYWtzZTVqU2RR?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-infleqtion-q3-earnings-call-points-to-a-bigger-computing-bus</guid>
-      <pubDate>Fri, 27 Nov 2026 12:08:00 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Standard Chartered advances quantum research in finance - Africa Business Communities</title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUJQcHdrUDE3dFN4U0dxZ0pacUF4UWZaRVQzLWJOdVhISXFPZmFySGswb0FnX1hBV1dCcFdQZUFaNDBPejhXV0tPUEZTMWVEb2pjNGhnQkJKV1U3YnVHa05KRnlodERiX0hXQ29laDlIR2lYS2QxY184bTI1aGozOUQwMWlYUkZMM1NrdXItRzQxUWtFY1doXzBsaXV3WjhSNF8zWg?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-standard-chartered-advances-quantum-research-in-finance-afri</guid>
-      <pubDate>Fri, 27 Nov 2026 11:53:46 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Researchers Build High-Quality Cat States With Near Certainty - Quantum Zeitgeist</title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxQbzd6X19qUEp0cmFsZ0Z6RG9CbFZRdzBxM0MzREZzVllYVDltOXFzZzlMME83REE1OUhtS3MyTTFwZ3psRnhIR0czTk5lOHpWbjJQWEhlcFR1NmE1OEpqdzlCLTNyN09UYTBlMTlWNWVBa2lMYVlITjlVa3dybUh3cmhZZUdRc2UyOF9YaE02MA?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-researchers-build-high-quality-cat-states-with-near-certaint</guid>
-      <pubDate>Fri, 27 Nov 2026 11:37:09 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Quantum computer scaling advances ... - eeNews Europe</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9lcG00U1VueGtsOFNrMHQxYlNtMVNYc3VvWUVjZGJfV3VvSHRaT2ZXdGNPQjhyMmlLT0l6UG1wWG9NOFdWeGJDMF9BMUQySS1uMmxTM2F0VVA5aVI2cmJnX3cwTWgtWUJsdDhyM25yOHhZSGt4?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-quantum-computer-scaling-advances-eenews-europe</guid>
-      <pubDate>Fri, 27 Nov 2026 11:23:21 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Lie Algebra Cuts Pulse Design Time For Superconducting Qubits - Quantum Zeitgeist</title>
-      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTFBQbzNYTElSYV8zYXBpNzVJQjNMbVBwNU84WXY0WFFCUURpWXEtOEMzOGM5dDJkV3RTRmRCRTBocHFYZ3MwTTFDM2tlUThwLUUtTWhqNTE4ZTd3YXY2X0RRd0pKQU54U0Q5M19n?oc=5</link>
-      <guid isPermaLink="false">2026-11-27-lie-algebra-cuts-pulse-design-time-for-superconducting-qubit</guid>
-      <pubDate>Fri, 27 Nov 2026 11:21:39 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Stanford Physicist Uses AI to Tackle Quantum Gravity Problem</title>
-      <link>https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/</link>
-      <guid isPermaLink="false">2026-11-26-stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem</guid>
-      <pubDate>Thu, 26 Nov 2026 12:32:21 GMT</pubDate>
-      <category>industry</category>
-      <description>via The Quantum Insider</description>
-    </item>
-    <item>
-      <title>European Quantum Community Reacts to New Quantum Strategy</title>
-      <link>https://thequantuminsider.com/2026/11/26/european-quantum-community-reacts-to-new-quantum-strategy/</link>
-      <guid isPermaLink="false">2026-11-26-european-quantum-community-reacts-to-new-quantum-strategy</guid>
-      <pubDate>Thu, 26 Nov 2026 09:40:04 GMT</pubDate>
-      <category>industry</category>
-      <description>via The Quantum Insider</description>
-    </item>
-    <item>
-      <title>Global Investors to Explore Australia’s Quantum Industry at 2027 Conference</title>
-      <link>https://thequantuminsider.com/2026/11/26/global-investors-explore-australia-quantum-industry-2027-conference/</link>
-      <guid isPermaLink="false">2026-11-26-global-investors-to-explore-australia-s-quantum-industry-at-</guid>
-      <pubDate>Thu, 26 Nov 2026 09:21:40 GMT</pubDate>
-      <category>industry</category>
-      <description>via The Quantum Insider</description>
-    </item>
-    <item>
-      <title>Quantum eMotion Completes Acquisition of Plurilock Security</title>
-      <link>https://thequantuminsider.com/2026/11/26/quantum-emotion-completes-acquisition-plurilock-security/</link>
-      <guid isPermaLink="false">2026-11-26-quantum-emotion-completes-acquisition-of-plurilock-security</guid>
-      <pubDate>Thu, 26 Nov 2026 09:14:50 GMT</pubDate>
-      <category>industry</category>
-      <description>via The Quantum Insider</description>
-    </item>
-    <item>
-      <title>Nordic Ministers Pledge Closer Cooperation on Quantum Research</title>
-      <link>https://thequantuminsider.com/2026/11/26/nordic-ministers-pledge-closer-cooperation-on-quantum-research/</link>
-      <guid isPermaLink="false">2026-11-26-nordic-ministers-pledge-closer-cooperation-on-quantum-resear</guid>
-      <pubDate>Thu, 26 Nov 2026 08:53:16 GMT</pubDate>
-      <category>industry</category>
-      <description>via The Quantum Insider</description>
-    </item>
-    <item>
-      <title>IQM to Deploy 54-Qubit Quantum Computer at South Korean Data Centre</title>
-      <link>https://thequantuminsider.com/2026/11/25/iqm-deploy-54-qubit-quantum-computer-south-korea-data-centre/</link>
-      <guid isPermaLink="false">2026-11-26-iqm-to-deploy-54-qubit-quantum-computer-at-south-korean-data</guid>
-      <pubDate>Wed, 25 Nov 2026 18:08:13 GMT</pubDate>
-      <category>industry</category>
-      <description>via The Quantum Insider</description>
-    </item>
-    <item>
-      <title>Riverlane and Nature Research Intelligence Release 2026 Quantum Error Correction Report Highlighting Shift to Full-Stack Engineering</title>
-      <link>https://quantumcomputingreport.com/riverlane-and-nature-research-intelligence-release-2026-quantum-error-correction-report-highlighting-shift-to-full-stack-engineering/</link>
-      <guid isPermaLink="false">2026-11-26-riverlane-and-nature-research-intelligence-release-2026-quan</guid>
-      <pubDate>Thu, 26 Nov 2026 05:14:05 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Computing Report</description>
-    </item>
-    <item>
-      <title>Equal1, NVIDIA, and Dell Technologies Demonstrate Real-Time Hybrid Quantum-Classical Rack Integration at SC26</title>
-      <link>https://quantumcomputingreport.com/equal1-nvidia-and-dell-technologies-demonstrate-real-time-hybrid-quantum-classical-rack-integration-at-sc26/</link>
-      <guid isPermaLink="false">2026-11-26-equal1-nvidia-and-dell-technologies-demonstrate-real-time-hy</guid>
-      <pubDate>Thu, 26 Nov 2026 04:48:05 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Computing Report</description>
-    </item>
-    <item>
-      <title>Classiq Updates Qmod Compiler to Synthesize 2048-Bit Shor’s Algorithm in Under 10 Seconds</title>
-      <link>https://quantumcomputingreport.com/classiq-updates-qmod-compiler-to-synthesize-2048-bit-shors-algorithm-in-under-10-seconds/</link>
-      <guid isPermaLink="false">2026-11-26-classiq-updates-qmod-compiler-to-synthesize-2048-bit-shor-s-</guid>
-      <pubDate>Thu, 26 Nov 2026 04:13:57 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Computing Report</description>
-    </item>
-    <item>
-      <title>University of Sussex and Universal Quantum Demonstrate Laser-Free Axial-Mode Entangling Gate on Doppler-Cooled Trapped Ions</title>
-      <link>https://quantumcomputingreport.com/university-of-sussex-and-universal-quantum-demonstrate-laser-free-axial-mode-entangling-gate-on-doppler-cooled-trapped-ions/</link>
-      <guid isPermaLink="false">2026-11-26-university-of-sussex-and-universal-quantum-demonstrate-laser</guid>
-      <pubDate>Thu, 26 Nov 2026 03:58:16 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Computing Report</description>
-    </item>
-    <item>
-      <title>Quantum eMotion Completes C$32 Million ($22.5 Million USD) Acquisition of Cybersecurity Provider Plurilock Security</title>
-      <link>https://quantumcomputingreport.com/quantum-emotion-completes-c32-million-22-5-million-usd-acquisition-of-cybersecurity-provider-plurilock-security/</link>
-      <guid isPermaLink="false">2026-11-26-quantum-emotion-completes-c-32-million-22-5-million-usd-acqu</guid>
-      <pubDate>Thu, 26 Nov 2026 03:53:09 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Computing Report</description>
-    </item>
-    <item>
-      <title>European Commission Proposes EU Quantum Act and Sovereign Tech Equity Fund to Scale Industrial Capacity by 2030</title>
-      <link>https://quantumcomputingreport.com/european-commission-proposes-eu-quantum-act-and-sovereign-tech-equity-fund-to-scale-industrial-capacity-by-2030/</link>
-      <guid isPermaLink="false">2026-11-26-european-commission-proposes-eu-quantum-act-and-sovereign-te</guid>
-      <pubDate>Thu, 26 Nov 2026 02:57:24 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Computing Report</description>
-    </item>
-    <item>
-      <title>IQM Quantum Computers Sells 54-Qubit Radiance R3 System to South Korean Quantum-AI Infrastructure Firm QAI</title>
-      <link>https://quantumcomputingreport.com/iqm-quantum-computers-sells-54-qubit-radiance-r3-system-to-south-korean-quantum-ai-infrastructure-firm-qai/</link>
-      <guid isPermaLink="false">2026-11-26-iqm-quantum-computers-sells-54-qubit-radiance-r3-system-to-s</guid>
-      <pubDate>Thu, 26 Nov 2026 02:18:06 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Computing Report</description>
-    </item>
-    <item>
-      <title>Zapata Quantum and University of Maryland Launch ForShor.ai Formal Verification Challenge for AI-Assisted Quantum Algorithm Design</title>
-      <link>https://quantumcomputingreport.com/zapata-quantum-and-university-of-maryland-launch-forshor-ai-formal-verification-challenge-for-ai-assisted-quantum-algorithm-design/</link>
-      <guid isPermaLink="false">2026-11-26-zapata-quantum-and-university-of-maryland-launch-forshor-ai-</guid>
-      <pubDate>Thu, 26 Nov 2026 02:05:25 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Computing Report</description>
-    </item>
-    <item>
-      <title>Spain sets 2035 deadline for medium-risk quantum-safe migration From CCN</title>
-      <link>https://quantumzeitgeist.com/ccn-quantum-safe-migration-spain-deadline/</link>
-      <guid isPermaLink="false">2026-11-26-spain-sets-2035-deadline-for-medium-risk-quantum-safe-migrat</guid>
-      <pubDate>Wed, 25 Nov 2026 21:30:21 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Zeitgeist</description>
-    </item>
-    <item>
-      <title>Error-correction thresholds rise for blind quantum algorithms</title>
-      <link>https://quantumzeitgeist.com/massachusetts-technology-error-correction-thresholds-rise/</link>
-      <guid isPermaLink="false">2026-11-26-error-correction-thresholds-rise-for-blind-quantum-algorithm</guid>
-      <pubDate>Wed, 25 Nov 2026 21:30:16 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Zeitgeist</description>
-    </item>
-    <item>
-      <title>Trotter errors in quantum simulation can be suppressed by random inputs</title>
-      <link>https://quantumzeitgeist.com/hong-kong-trotter-errors-quantum-simulation/</link>
-      <guid isPermaLink="false">2026-11-26-trotter-errors-in-quantum-simulation-can-be-suppressed-by-ra</guid>
-      <pubDate>Wed, 25 Nov 2026 20:12:22 GMT</pubDate>
-      <category>industry</category>
-      <description>via Quantum Zeitgeist</description>
-    </item>
-    <item>
-      <title>SEALSQ quantum shares to trade on Euronext Growth Paris</title>
-      <link>https://quantumzeitgeist.com/sealsq-quantum-shares-trade-euronext-growth/</link>
-      <guid isPermaLink="false">2026-11-26-sealsq-quantum-shares-to-trade-on-euronext-growth-paris</guid>
-      <pubDate>Wed, 25 Nov 2026 20:12:14 GMT</pubDate>
       <category>industry</category>
       <description>via Quantum Zeitgeist</description>
     </item>
