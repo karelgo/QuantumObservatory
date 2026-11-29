@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-11-28T14:55:50.042Z",
-  "latest": "2026-11-28",
+  "generated_at": "2026-11-29T14:54:34.136Z",
+  "latest": "2026-11-29",
   "days": [
+    {
+      "date": "2026-11-29",
+      "count": 29,
+      "categories": {
+        "industry": 28,
+        "research": 1
+      }
+    },
     {
       "date": "2026-11-28",
       "count": 36,
