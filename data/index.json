@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-05T15:03:29.927Z",
-  "latest": "2026-12-05",
+  "generated_at": "2026-12-06T15:03:33.514Z",
+  "latest": "2026-12-06",
   "days": [
+    {
+      "date": "2026-12-06",
+      "count": 38,
+      "categories": {
+        "industry": 38
+      }
+    },
     {
       "date": "2026-12-05",
       "count": 37,
