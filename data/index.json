@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-08T17:33:08.465Z",
-  "latest": "2026-12-08",
+  "generated_at": "2026-12-09T19:50:51.606Z",
+  "latest": "2026-12-09",
   "days": [
+    {
+      "date": "2026-12-09",
+      "count": 50,
+      "categories": {
+        "industry": 44,
+        "research": 5,
+        "software": 1
+      }
+    },
     {
       "date": "2026-12-08",
       "count": 51,
