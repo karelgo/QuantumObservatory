@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "sources": [
     {
       "id": "arxiv-quant-ph",
@@ -7,24 +7,23 @@
       "ok": true,
       "fetched": 40,
       "kept": 0,
-      "fetched_at": "2026-12-10T21:50:24.249Z"
+      "fetched_at": "2026-12-11T22:45:12.563Z"
     },
     {
       "id": "npj-quantum-information",
       "name": "npj Quantum Information",
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 8,
       "kept": 0,
-      "error": "unrecognized feed format (not RSS/Atom/RDF)",
-      "fetched_at": "2026-12-10T21:50:24.305Z"
+      "fetched_at": "2026-12-11T22:45:12.592Z"
     },
     {
       "id": "prx-quantum",
       "name": "PRX Quantum",
       "ok": true,
       "fetched": 100,
-      "kept": 0,
-      "fetched_at": "2026-12-10T21:50:24.306Z"
+      "kept": 1,
+      "fetched_at": "2026-12-11T22:45:12.593Z"
     },
     {
       "id": "qiskit-releases",
@@ -32,7 +31,7 @@
       "ok": true,
       "fetched": 10,
       "kept": 0,
-      "fetched_at": "2026-12-10T21:50:24.307Z"
+      "fetched_at": "2026-12-11T22:45:12.594Z"
     },
     {
       "id": "cirq-releases",
@@ -40,7 +39,7 @@
       "ok": true,
       "fetched": 10,
       "kept": 0,
-      "fetched_at": "2026-12-10T21:50:24.308Z"
+      "fetched_at": "2026-12-11T22:45:12.595Z"
     },
     {
       "id": "pennylane-releases",
@@ -48,7 +47,7 @@
       "ok": true,
       "fetched": 10,
       "kept": 0,
-      "fetched_at": "2026-12-10T21:50:24.309Z"
+      "fetched_at": "2026-12-11T22:45:12.596Z"
     },
     {
       "id": "cudaq-releases",
@@ -56,15 +55,15 @@
       "ok": true,
       "fetched": 10,
       "kept": 0,
-      "fetched_at": "2026-12-10T21:50:24.309Z"
+      "fetched_at": "2026-12-11T22:45:12.597Z"
     },
     {
       "id": "qutip-releases",
       "name": "QuTiP releases",
       "ok": true,
       "fetched": 10,
-      "kept": 0,
-      "fetched_at": "2026-12-10T21:50:24.310Z"
+      "kept": 3,
+      "fetched_at": "2026-12-11T22:45:12.598Z"
     },
     {
       "id": "aws-quantum-blog",
@@ -72,7 +71,7 @@
       "ok": true,
       "fetched": 10,
       "kept": 0,
-      "fetched_at": "2026-12-10T21:50:24.310Z"
+      "fetched_at": "2026-12-11T22:45:12.599Z"
     },
     {
       "id": "quantum-insider",
@@ -80,15 +79,15 @@
       "ok": true,
       "fetched": 10,
       "kept": 10,
-      "fetched_at": "2026-12-10T21:50:24.311Z"
+      "fetched_at": "2026-12-11T22:45:12.600Z"
     },
     {
       "id": "quantum-computing-report",
       "name": "Quantum Computing Report",
       "ok": true,
       "fetched": 10,
-      "kept": 6,
-      "fetched_at": "2026-12-10T21:50:24.312Z"
+      "kept": 8,
+      "fetched_at": "2026-12-11T22:45:12.601Z"
     },
     {
       "id": "quantum-zeitgeist",
@@ -96,15 +95,15 @@
       "ok": true,
       "fetched": 200,
       "kept": 10,
-      "fetched_at": "2026-12-10T21:50:24.313Z"
+      "fetched_at": "2026-12-11T22:45:12.602Z"
     },
     {
       "id": "physorg-quantum",
       "name": "Phys.org — Quantum Physics",
       "ok": true,
       "fetched": 30,
-      "kept": 5,
-      "fetched_at": "2026-12-10T21:50:24.314Z"
+      "kept": 1,
+      "fetched_at": "2026-12-11T22:45:12.603Z"
     },
     {
       "id": "nist-news",
@@ -112,15 +111,15 @@
       "ok": true,
       "fetched": 40,
       "kept": 0,
-      "fetched_at": "2026-12-10T21:50:24.314Z"
+      "fetched_at": "2026-12-11T22:45:12.603Z"
     },
     {
       "id": "gnews-quantum",
       "name": "Google News — quantum computing",
       "ok": true,
-      "fetched": 103,
+      "fetched": 110,
       "kept": 15,
-      "fetched_at": "2026-12-10T21:50:24.315Z"
+      "fetched_at": "2026-12-11T22:45:12.604Z"
     }
   ]
 }
