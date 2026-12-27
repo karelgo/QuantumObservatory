@@ -5,7 +5,127 @@
     <link>https://karelgo.github.io/QuantumObservatory</link>
     <description>Everything that happened in quantum computing, collapsed into one daily digest. A QuantumVerse sister project.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:17:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:31:58 GMT</lastBuildDate>
+    <item>
+      <title>Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?</title>
+      <link>https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/</link>
+      <guid isPermaLink="false">2026-12-27-quantum-computers-keep-breaking-records-so-why-does-a-los-al</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:10 GMT</pubDate>
+      <category>industry</category>
+      <description>via The Quantum Insider</description>
+    </item>
+    <item>
+      <title>Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure</title>
+      <link>https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure/</link>
+      <guid isPermaLink="false">2026-12-27-seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-indu</guid>
+      <pubDate>Sun, 27 Dec 2026 01:16:24 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65 Qubits in Mid-2027</title>
+      <link>https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027/</link>
+      <guid isPermaLink="false">2026-12-27-srsti-quantum-and-srmist-unveil-10-qubit-superconducting-pro</guid>
+      <pubDate>Sun, 27 Dec 2026 01:03:31 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration</title>
+      <link>https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration/</link>
+      <guid isPermaLink="false">2026-12-27-uscc-urges-congress-to-mandate-binding-federal-post-quantum-</guid>
+      <pubDate>Sun, 27 Dec 2026 00:16:22 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>Waseda, RIKEN, and NICT Couple Over 100 Individually Addressable Atoms to a Single Optical Nanofiber</title>
+      <link>https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber/</link>
+      <guid isPermaLink="false">2026-12-27-waseda-riken-and-nict-couple-over-100-individually-addressab</guid>
+      <pubDate>Sat, 26 Dec 2026 23:53:06 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Computing Report</description>
+    </item>
+    <item>
+      <title>Waseda University links 100+ atoms to a single fiber optic cable</title>
+      <link>https://quantumzeitgeist.com/waseda-university-links-atoms-single-optic/</link>
+      <guid isPermaLink="false">2026-12-27-waseda-university-links-100-atoms-to-a-single-fiber-optic-ca</guid>
+      <pubDate>Sun, 27 Dec 2026 12:26:29 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Vellore Institute of Technology tests quantum-safe Wi-Fi handshake</title>
+      <link>https://quantumzeitgeist.com/quantum-safe-wi-fi-vellore-technology/</link>
+      <guid isPermaLink="false">2026-12-27-vellore-institute-of-technology-tests-quantum-safe-wi-fi-han</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:09 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Cryptography Consulting Releases Post-Quantum Transition Guide</title>
+      <link>https://quantumzeitgeist.com/cryptography-consulting-transition-guide-post-quantum/</link>
+      <guid isPermaLink="false">2026-12-27-cryptography-consulting-releases-post-quantum-transition-gui</guid>
+      <pubDate>Sun, 27 Dec 2026 09:05:40 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Quantum gates can be realized during qubit transport</title>
+      <link>https://quantumzeitgeist.com/ciencia-materiales-quantum-gates-realized-qubit/</link>
+      <guid isPermaLink="false">2026-12-27-quantum-gates-can-be-realized-during-qubit-transport</guid>
+      <pubDate>Sun, 27 Dec 2026 08:36:47 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>New algorithm could speed real-time decoding of atom loss in qubits</title>
+      <link>https://quantumzeitgeist.com/timeleap-decoder-for-atom-loss-in-qubits/</link>
+      <guid isPermaLink="false">2026-12-27-new-algorithm-could-speed-real-time-decoding-of-atom-loss-in</guid>
+      <pubDate>Sun, 27 Dec 2026 08:30:42 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>A qubit ‘remembers’ the last gate, LKS Next Quantum Group’s finding</title>
+      <link>https://quantumzeitgeist.com/cz-gates-timing-errors-virtual-z-rotations/</link>
+      <guid isPermaLink="false">2026-12-27-a-qubit-remembers-the-last-gate-lks-next-quantum-group-s-fin</guid>
+      <pubDate>Sun, 27 Dec 2026 08:27:02 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>New method trains quantum circuits to simulate materials’ thermal behaviour</title>
+      <link>https://quantumzeitgeist.com/quantum-circuits-variational-ansatz-materials-thermal-behaviour/</link>
+      <guid isPermaLink="false">2026-12-27-new-method-trains-quantum-circuits-to-simulate-materials-the</guid>
+      <pubDate>Sun, 27 Dec 2026 08:17:51 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Fault tolerance road map separates quantum needs from hardware limits now</title>
+      <link>https://quantumzeitgeist.com/fault-tolerant-quantum-computing-roadmap-hardware-limits/</link>
+      <guid isPermaLink="false">2026-12-27-fault-tolerance-road-map-separates-quantum-needs-from-hardwa</guid>
+      <pubDate>Sun, 27 Dec 2026 08:17:07 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Quantum feature maps could worsen as imaging data changes, shows Dallas Team</title>
+      <link>https://quantumzeitgeist.com/quantum-feature-maps-bandwidth-shift-sensitivity-analysis/</link>
+      <guid isPermaLink="false">2026-12-27-quantum-feature-maps-could-worsen-as-imaging-data-changes-sh</guid>
+      <pubDate>Sun, 27 Dec 2026 08:03:05 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
+    <item>
+      <title>Transfer learning improves Rydberg sensor data quality in noisy fields</title>
+      <link>https://quantumzeitgeist.com/rydberg-sensors-transfer-learning-data-quality-enhancement/</link>
+      <guid isPermaLink="false">2026-12-27-transfer-learning-improves-rydberg-sensor-data-quality-in-no</guid>
+      <pubDate>Sat, 26 Dec 2026 23:15:15 GMT</pubDate>
+      <category>industry</category>
+      <description>via Quantum Zeitgeist</description>
+    </item>
     <item>
       <title>New code shrinks post-quantum signatures for tiny microcontrollers</title>
       <link>https://quantumzeitgeist.com/technical-kosice-post-quantum-signatures-code/</link>
@@ -285,126 +405,6 @@
       <pubDate>Thu, 24 Dec 2026 21:38:21 GMT</pubDate>
       <category>industry</category>
       <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Should Investors Buy Rigetti Computing Stock in 2027? - The Globe and Mail</title>
-      <link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdGtSLWxWRzE4QUtSQzBNUzlfdGlhTF84dVBZNGFHUGZvSERxVGpwcUVsb0o4WUoxVHRHemxOYkJ1UkNTTkZhSlQzYlN1U1Q1a05JX3QtMUlXU1hKTVZtQm1JUUFjcl9yVHJqTnVwOGZqa3FISzlpemtWeFFmaFBZb09iTzNHVXRTR0xRek5OZURZVHpVTWZTUHp4Znl1SDA0OXU4a0RUOUZRUjlMenZ6bG1oTWpjTnBtVHBpelZtSVJNS0xMZXRFM2FhQnVWZFJ4QlE?oc=5</link>
-      <guid isPermaLink="false">2026-12-25-should-investors-buy-rigetti-computing-stock-in-2027-the-glo</guid>
-      <pubDate>Thu, 24 Dec 2026 20:54:20 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Delft Links Two Diamond Chip Qubits In A Step Towards Faster Quantum Networks - Quantum Zeitgeist</title>
-      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTFBJZnZMcE9hZ1pTS2h3UU56VWdUOXRQNFpiSjltMUNxbkJTX0FrZ09Qb1M0a29pT2p3Y0IzSVl4cDRhTzRDeFh0U0M4SUJhNXhlTFg1QzFURElaajBnNnNLTG5tNDBPckVGTUYwU0JKVUthc1I2SXctUUEyT0Nfb0k?oc=5</link>
-      <guid isPermaLink="false">2026-12-25-delft-links-two-diamond-chip-qubits-in-a-step-towards-faster</guid>
-      <pubDate>Thu, 24 Dec 2026 20:00:16 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Xanadu Quantum Technologies advances 13%, bouncing back from recent slide (XNDU) - Seeking Alpha</title>
-      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmN4UFgyS1hNNXowUnBoMTY5bTRCUEZtRG05UjJPNzJmSl9KUndCZGVYejhDNlZXbGtYcnRVdkxJWUVBd0hRMDd1UmIwaEEyZnI2akFoSlYyOXR1by1JUTZGZkJWcUJDMWIzdVFIYWJJOEtvLWhudWZaU21XLVlJQ3QtUFcwTFhkRjZxVW0zRjc5dmMwTTM3aFg0N2xRcXc1WXd5dnhkQThsTzFtTEE?oc=5</link>
-      <guid isPermaLink="false">2026-12-25-xanadu-quantum-technologies-advances-13-bouncing-back-from-r</guid>
-      <pubDate>Thu, 24 Dec 2026 19:01:20 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>QBTS vs. IONQ: Why D-Wave Quantum Could Outperform IonQ in 2027 - TradingView</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX3hSYXc0SVVEWFBXZVd5SThiSzk1c1NhT01TRDJsU2dhbFRKYUl5OWZTRGo5OWlIajJmNFF4RkJYZkQ0ampTY29pM2o5SFNncmpUcEJYRDFZaVZCYk1tdUlBUU5GTlQ2TGVUVGZjVl9fNnNyRnduYmdnbzZ3eFBhMDRzdFY0WnlhX1d2dHI2aE5uSFJHU3BuV0dqT1FQOFFBOFMwamdGV3RRdl9aWmpPeFJGMlI0TEZV?oc=5</link>
-      <guid isPermaLink="false">2026-12-25-qbts-vs-ionq-why-d-wave-quantum-could-outperform-ionq-in-202</guid>
-      <pubDate>Thu, 24 Dec 2026 19:00:00 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Belpointe Strategist Names Three Tech Plays for 2027: IBM Quantum Computing, Palo Alto AI Security and Anthropic's Regulatory Tailwind - BigGo Finance</title>
-      <link>https://news.google.com/rss/articles/CBMidkFVX3lxTE5vMFIwZVJ0aXVWWDVsdlZjVzZWQ3VXdFVOWVlINGdXTF8tbmcwU0lJNzZIVFc2S2xMUnZvS1UwbVByRFJ1LTBQeDhqNUxDR3VWaExaUEdhcDM0N1ZjX05lZG5udEY3bW14SW5ISHFFOW1NQmZnOVE?oc=5</link>
-      <guid isPermaLink="false">2026-12-25-belpointe-strategist-names-three-tech-plays-for-2027-ibm-qua</guid>
-      <pubDate>Thu, 24 Dec 2026 18:15:00 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Is 2027 The Year For Quantum Computing Stocks? - Benzinga</title>
-      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxORGtRTWc3S25JUWRQMF9wMlRkM2Q3bHNkTjJpZkg4T2pyWjVSa2VjUGI4WldFaUFVWGlyM2hPeEZEOC1iT3NBNlJTT2duN3ZpcEdyc2EwZ0hGUnN2Ujhfc0F2TzJwa2NqVmRvSTQ1N1pleXAtNHNOeFgtcW1mdlV3dzBscExqWGxidUpaY1M5N1M5VzR3aDg3Ug?oc=5</link>
-      <guid isPermaLink="false">2026-12-25-is-2027-the-year-for-quantum-computing-stocks-benzinga</guid>
-      <pubDate>Thu, 24 Dec 2026 17:12:11 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>New software schedules quantum and classical computing tasks in a single workflow - Tech Xplore</title>
-      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxPUFk3Szd0QzFrbDZSV2JLdThSMzNQNlFVRDFXd250UEt5V2xJRWF2dUZMaVAyREoxZXhmNWVuNGIxTVpxSktaUnZzcEJDUXJwZF9qcVktb2JIMFVPcnpfVGZxemw0WVVXZEhza0t1WUpNZTB6bW1hYkV4U2JKVjJPRk92MDE3SXJMaVE?oc=5</link>
-      <guid isPermaLink="false">2026-12-25-new-software-schedules-quantum-and-classical-computing-tasks</guid>
-      <pubDate>Thu, 24 Dec 2026 17:00:02 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Cerebras Systems vs. IonQ: Is the AI or Quantum Computing Stock the Better Buy for 2027? - The Motley Fool</title>
-      <link>https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTGZFd1lGelJvUXNaSWpqbmtGeFRWTzJLbUxDMWNUOUZtaEc5NUZSRE1xS2wyTWR3Qm9nWVNUNUgzSkxyMkx2aVhvZ3pVVVBHZFlabTRrRVVVc2pYcWROeXNlTlQ2YV9abUNpOVpRSGxHdVdOcHYyMGhQN3Uyc3ZJV0IyMmFvcm9iNERzc1NUZzR6aF9UakJrYS1ZZzFJTjd0NV9Ja3lQMU4xUll4bVduR2loenhCN1NOOHM4d09DWk9ERG1oRzRHNlJ3TURlSDZFclg1Zg?oc=5</link>
-      <guid isPermaLink="false">2026-12-25-cerebras-systems-vs-ionq-is-the-ai-or-quantum-computing-stoc</guid>
-      <pubDate>Thu, 24 Dec 2026 16:35:28 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Boulder tech company raises $355 million, approaches $6B valuation - The Business Journals</title>
-      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTjhoS1RMNFdNRkFOQ29Ha0hUZnozaVIwbHRkWFBFeHVkT1c5OXlQSTZ4ekc2ZTJHYVpxZlVoTFJyYjYtYTgyVThlRjdTMHFPZkFkYjJKTTV4OW82c1N3Q2NYcFNCX1ozc1VWUGw2RWZXeUM4OFNPVkZwNUU3Um80VVVNaWdxQTJrVlVPc05POEUtOVBYdHJDaXhyeDBnUTdZck5uZE1LV0s?oc=5</link>
-      <guid isPermaLink="false">2026-12-25-boulder-tech-company-raises-355-million-approaches-6b-valuat</guid>
-      <pubDate>Thu, 24 Dec 2026 14:56:00 GMT</pubDate>
-      <category>industry</category>
-      <description>via Google News — quantum computing</description>
-    </item>
-    <item>
-      <title>Quantum optics with native excitations of a quantum magnet</title>
-      <link>https://arxiv.org/abs/2612.41438v1</link>
-      <guid isPermaLink="false">2026-12-25-quantum-optics-with-native-excitations-of-a-quantum-magnet</guid>
-      <pubDate>Thu, 24 Dec 2026 18:58:18 GMT</pubDate>
-      <category>research</category>
-      <description>via arXiv quant-ph</description>
-    </item>
-    <item>
-      <title>Automating Coherent-Error Compensation with a Learned Quantum Compiler</title>
-      <link>https://arxiv.org/abs/2612.41425v1</link>
-      <guid isPermaLink="false">2026-12-25-automating-coherent-error-compensation-with-a-learned-quantu</guid>
-      <pubDate>Thu, 24 Dec 2026 18:54:45 GMT</pubDate>
-      <category>research</category>
-      <description>via arXiv quant-ph</description>
-    </item>
-    <item>
-      <title>Classical Obfuscation of Quantum Channels</title>
-      <link>https://arxiv.org/abs/2612.41419v1</link>
-      <guid isPermaLink="false">2026-12-25-classical-obfuscation-of-quantum-channels</guid>
-      <pubDate>Thu, 24 Dec 2026 18:51:44 GMT</pubDate>
-      <category>research</category>
-      <description>via arXiv quant-ph</description>
-    </item>
-    <item>
-      <title>Continuous Symmetry Breaking and Multi-partite Entanglement Witness</title>
-      <link>https://arxiv.org/abs/2612.41417v1</link>
-      <guid isPermaLink="false">2026-12-25-continuous-symmetry-breaking-and-multi-partite-entanglement-</guid>
-      <pubDate>Thu, 24 Dec 2026 18:50:37 GMT</pubDate>
-      <category>research</category>
-      <description>via arXiv quant-ph</description>
-    </item>
-    <item>
-      <title>Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies</title>
-      <link>https://arxiv.org/abs/2612.41411v1</link>
-      <guid isPermaLink="false">2026-12-25-classifying-transversal-non-clifford-gates-on-quantum-ldpc-c</guid>
-      <pubDate>Thu, 24 Dec 2026 18:45:31 GMT</pubDate>
-      <category>research</category>
-      <description>via arXiv quant-ph</description>
-    </item>
-    <item>
-      <title>Particle-based partial transpose and negativity for indistinguishable particles</title>
-      <link>https://arxiv.org/abs/2612.41374v1</link>
-      <guid isPermaLink="false">2026-12-25-particle-based-partial-transpose-and-negativity-for-indistin</guid>
-      <pubDate>Thu, 24 Dec 2026 18:25:26 GMT</pubDate>
-      <category>research</category>
-      <description>via arXiv quant-ph</description>
     </item>
   </channel>
 </rss>
